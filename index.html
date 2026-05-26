@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Voky B' | Nouilles sèches traditionnelles</title>
+    <meta
+      name="description"
+      content="Voky B' propose des nouilles sèches traditionnelles généreuses, prêtes en 4 minutes et fièrement fabriquées à Madagascar."
+    />
+    <link rel="icon" href="assets/logo-vokyb.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-nav" href="#main">Aller au contenu</a>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#accueil" aria-label="Accueil Voky B'">
+        <img src="assets/logo-rouge-1-wide.png" alt="Voky B'" />
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
+        <a href="#gamme">Gamme</a>
+        <a href="#qualite">Qualité</a>
+        <a href="#preparation">Préparation</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="header-cta" href="#contact">Commander</a>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="accueil" aria-label="Voky B'">
+        <div class="hero-content reveal">
+          <img class="hero-logo" src="assets/logo-rouge-2-wide.png" alt="Voky B'" />
+          <h1>
+            <span>Nouilles</span>
+            <span>sèches</span>
+            <span>traditionnelles</span>
+          </h1>
+          <p>
+            Nouilles sèches traditionnelles, généreuses, prêtes en 4 minutes et fièrement
+            fabriquées à Madagascar.
+          </p>
+          <div class="hero-actions" aria-label="Actions principales">
+            <a class="button button-primary" href="#gamme">
+              Découvrir les goûts
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h12m-5-5 5 5-5 5" />
+              </svg>
+            </a>
+            <a class="button button-ghost" href="#preparation">Voir la préparation</a>
+          </div>
+        </div>
+
+        <div class="hero-ribbon" aria-hidden="true">
+          <span>Vita</span>
+          <strong>Malagasy</strong>
+        </div>
+
+        <div class="hero-notes" aria-label="Promesses Voky B'">
+          <span>Sans huile végétale</span>
+          <span>Texture ferme</span>
+          <span>Cuisson 4 min</span>
+        </div>
+      </section>
+
+      <div class="ticker" aria-label="Signature de marque">
+        <div>
+          <span>Mahavoky sady matsiro !</span>
+          <span>Nouilles sèches traditionnelles</span>
+          <span>Le goût qui rassasie vraiment</span>
+          <span>Vita Malagasy</span>
+        </div>
+      </div>
+
+      <section class="intro section-pad" aria-labelledby="intro-title">
+        <div class="section-copy reveal">
+          <p class="section-label">La marque</p>
+          <h2 id="intro-title">Un goût populaire, une présence qui claque en rayon.</h2>
+          <p>
+            Voky B' assume une identité chaude, gourmande et directe : du jaune solaire,
+            du rouge appétit, un logo rond et une vraie famille de produits pensée pour
+            les repas rapides, copieux et savoureux.
+          </p>
+        </div>
+        <div class="intro-visual reveal">
+          <img src="assets/famille-vokyb.png" alt="Famille de produits Voky B'" />
+        </div>
+      </section>
+
+      <section class="range section-pad" id="gamme" aria-labelledby="range-title">
+        <div class="section-heading reveal">
+          <p class="section-label">La gamme</p>
+          <h2 id="range-title">Cinq formats de gourmandise, une même signature.</h2>
+        </div>
+
+        <div class="product-stage reveal" style="--active-flavor: #8fe4e6">
+          <div class="stage-media">
+            <img id="featured-image" src="assets/boeuf.png" alt="Sachet Voky B' saveur boeuf" />
+          </div>
+          <div class="stage-copy">
+            <p class="stage-label" id="featured-badge">Saveur boeuf</p>
+            <h3 id="featured-title">Boeuf authentique</h3>
+            <p id="featured-description">
+              Un goût profond, riche et savoureux, pensé pour les repas rapides qui gardent
+              du caractère.
+            </p>
+            <div class="flavor-tabs" role="tablist" aria-label="Choisir une saveur">
+              <button class="flavor-tab is-active" type="button" data-product="boeuf" aria-pressed="true">
+                Boeuf
+              </button>
+              <button class="flavor-tab" type="button" data-product="piquant" aria-pressed="false">
+                Piquant
+              </button>
+              <button class="flavor-tab" type="button" data-product="spicy" aria-pressed="false">
+                Spicy
+              </button>
+              <button class="flavor-tab" type="button" data-product="tom-yum" aria-pressed="false">
+                Tom Yum
+              </button>
+              <button class="flavor-tab" type="button" data-product="nature" aria-pressed="false">
+                Nature
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-grid" aria-label="Produits Voky B'">
+          <article class="product-card reveal" style="--pack: #8fe4e6">
+            <img src="assets/boeuf.png" alt="Voky B' saveur boeuf" loading="lazy" />
+            <div>
+              <h3>Saveur boeuf</h3>
+              <p>Riche, généreux, très rassasiant.</p>
+              <button type="button" data-select="boeuf">Voir</button>
+            </div>
+          </article>
+
+          <article class="product-card reveal" style="--pack: #ec4341">
+            <img src="assets/piquant.png" alt="Voky B' poulet piquant soupe" loading="lazy" />
+            <div>
+              <h3>Poulet piquant</h3>
+              <p>Un rouge vif pour réveiller les papilles.</p>
+              <button type="button" data-select="piquant">Voir</button>
+            </div>
+          </article>
+
+          <article class="product-card reveal" style="--pack: #151210">
+            <img src="assets/spicy.png" alt="Voky B' poulet spicy nouilles sautées" loading="lazy" />
+            <div>
+              <h3>Poulet spicy</h3>
+              <p>Extra spicy, intense et très visuel.</p>
+              <button type="button" data-select="spicy">Voir</button>
+            </div>
+          </article>
+
+          <article class="product-card reveal" style="--pack: #f5a52b">
+            <img src="assets/tom-yum.png" alt="Voky B' Tom Yum" loading="lazy" />
+            <div>
+              <h3>Tom Yum</h3>
+              <p>Fraîcheur citronnée, chaleur épicée.</p>
+              <button type="button" data-select="tom-yum">Voir</button>
+            </div>
+          </article>
+
+          <article class="product-card product-wide reveal" style="--pack: #fdcf1d">
+            <img src="assets/nature.png" alt="Voky B' nature 500g" loading="lazy" />
+            <div>
+              <h3>Nature 500g</h3>
+              <p>Le grand format jaune pour toutes les recettes.</p>
+              <button type="button" data-select="nature">Voir</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="quality section-pad" id="qualite" aria-labelledby="quality-title">
+        <div class="quality-copy reveal">
+          <p class="section-label">Qualité</p>
+          <h2 id="quality-title">Pensées pour rassasier, faites pour rester fermes.</h2>
+          <p>
+            Une texture qui tient, une préparation rapide et un positionnement clair :
+            Voky B' parle au quotidien, au repas familial et aux recettes improvisées.
+          </p>
+        </div>
+
+        <div class="quality-list reveal">
+          <article>
+            <span>01</span>
+            <h3>4 minutes</h3>
+            <p>Un temps court, facile à retenir et parfait pour les pauses gourmandes.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Sans huile végétale</h3>
+            <p>Une promesse simple, lisible, directement présente sur le packaging.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Texture ferme</h3>
+            <p>Des nouilles sèches qui gardent de la tenue après cuisson.</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>Fabriqué à Madagascar</h3>
+            <p>Une marque locale, fière de son origine et de sa table.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="recipe-band" aria-labelledby="recipe-title">
+        <img src="assets/hero-500g-web.jpg" alt="Voky B' 500g avec bol de nouilles" loading="lazy" />
+        <div class="recipe-content reveal">
+          <h2 id="recipe-title">Mahavoky sady matsiro !</h2>
+          <p>
+            Le grand format accompagne les recettes familiales : légumes, oeuf, poulet,
+            boeuf ou piment, la base reste généreuse.
+          </p>
+        </div>
+      </section>
+
+      <section class="prep section-pad" id="preparation" aria-labelledby="prep-title">
+        <div class="section-heading reveal">
+          <p class="section-label">Préparation</p>
+          <h2 id="prep-title">Un rituel simple, visible, mémorisable.</h2>
+        </div>
+        <div class="prep-steps">
+          <article class="reveal">
+            <span>1</span>
+            <h3>Faire bouillir</h3>
+            <p>Préparer l'eau et garder le sachet d'assaisonnement à portée de main.</p>
+          </article>
+          <article class="reveal">
+            <span>2</span>
+            <h3>Cuire 4 min</h3>
+            <p>Ajouter les nouilles et remuer pour obtenir une texture régulière.</p>
+          </article>
+          <article class="reveal">
+            <span>3</span>
+            <h3>Assaisonner</h3>
+            <p>Verser la saveur choisie : boeuf, piquant, spicy, Tom Yum ou nature.</p>
+          </article>
+          <article class="reveal">
+            <span>4</span>
+            <h3>Déguster</h3>
+            <p>Servir chaud, seul ou avec des légumes, oeufs, viande ou herbes fraîches.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery section-pad" aria-labelledby="gallery-title">
+        <div class="section-copy reveal">
+          <p class="section-label">Univers visuel</p>
+          <h2 id="gallery-title">Un monde chaud, populaire et ultra gourmand.</h2>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="reveal">
+            <img src="assets/family-kitchen-web.jpg" alt="Mise en scène cuisine Voky B'" loading="lazy" />
+            <figcaption>Le goût qui rassasie vraiment.</figcaption>
+          </figure>
+          <figure class="reveal">
+            <img src="assets/table-spread-web.jpg" alt="Produits Voky B' sur table avec bols de nouilles" loading="lazy" />
+            <figcaption>Une gamme pensée pour le rayon et la table.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+        <div class="contact-copy reveal">
+          <p class="section-label">Contact</p>
+          <h2 id="contact-title">Parlons distribution, commande et présence en rayon.</h2>
+          <p>
+            Pour les points de vente, grossistes, restaurants ou partenaires, laissez un
+            message et l'équipe Voky B' vous recontacte.
+          </p>
+          <a class="button button-primary" href="mailto:contact@vokyb.mg">
+            contact@vokyb.mg
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h12m-5-5 5 5-5 5" />
+            </svg>
+          </a>
+        </div>
+
+        <form class="contact-form reveal" aria-label="Formulaire de contact">
+          <label>
+            Nom
+            <input name="name" type="text" autocomplete="name" required />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" autocomplete="email" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button class="button button-dark" type="submit">Envoyer la demande</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <img src="assets/logo-maron-wide.png" alt="Voky B'" loading="lazy" />
+      <p>Nouilles sèches traditionnelles. Vita Malagasy.</p>
+      <a href="#accueil">Retour en haut</a>
+    </footer>
+  </body>
+</html>
